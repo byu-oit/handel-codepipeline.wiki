@@ -1,5 +1,8 @@
 # Introduction
-The *CodeBuild* phase type configures a pipeline phase to build the source code pulled from the repository. The second phase of every pipeline created with Handel-CodePipeline must be a build code phase such as this CodeBuild type. 
+The *CodeBuild* phase type configures a pipeline phase to build the source code pulled from the repository. The second phase of every pipeline created with Handel-CodePipeline must be a build code phase such as this CodeBuild type.
+
+# Build Configuration
+You can specify any arbitrary build process in this phase using the [*buildspec.yml* file](http://docs.aws.amazon.com/codebuild/latest/userguide/build-spec-ref.html). You must have this *buildspec.yml* file in the root of your repository or the CodeBuild phase will fail.
 
 # Parameters
 | Parameter | Type | Required | Default | Description |

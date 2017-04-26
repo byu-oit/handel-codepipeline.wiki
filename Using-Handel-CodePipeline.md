@@ -1,6 +1,11 @@
 # Introduction
 Handel-CodePipeline is a command-line utility that you can use to facilitate creation of CodePipelines that use the Handel library for deployment. This page details how to use this library.
 
+# AWS Permissions
+When you run Handel-CodePipeline to create a new pipeline, you must run it with a set of AWS IAM credentials that have administrator privileges. This is because Handel-CodePipeline creates roles for the deploy phase of the pipeline that have administrator privileges. 
+
+Once the pipeline is created, it will only use the created role for deployments, so you won't need to keep the user around with administrator privileges. Since human users are recommended to have non-administrative permissions, it is recommended you use a temporary user with admin permissions to create the pipeline, then delete that user once the pipeline is created.
+
 # Using Handel-CodePipeline
 To create a new pipeline, do the following:
 1. Make sure you have already created your [Handel file](https://github.com/byu-oit-appdev/handel/wiki/Handel-File) that specifies how your application should be deployed.

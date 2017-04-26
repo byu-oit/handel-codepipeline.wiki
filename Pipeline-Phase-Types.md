@@ -1,0 +1,2 @@
+# Introduction
+In your pipeline specification file that you provide to Handel-CodePipeline, you must specify which phases you want to include in your pipeline. This section contains information about the various phase types and how you can configure them.

@@ -1,0 +1,26 @@
+# Introduction
+Handel-CodePipeline is a command-line utility that you can use to facilitate creation of CodePipelines that use the Handel library for deployment. This page details how to use this library.
+
+# Using Handel-CodePipeline
+To create a new pipeline, do the following:
+1. Make sure you have already created your [Handel file](https://github.com/byu-oit-appdev/handel/wiki/Handel-File) that specifies how your application should be deployed.
+1. Create a new [handel-codepipeline.yml file](https://github.com/byu-oit-appdev/handel-codepipeline/wiki/Handel-CodePipeline-File) in your repository. 
+2. Install Handel-CodePipeline
+```
+npm install -g handel-codepipeline
+```
+3. Run Handel-CodePipeline
+```
+handel-codepipeline
+```
+4. Handel-CodePipeline will walk you through a series of questions, asking you to provide further input:
+```
+Welcome to the Handel CodePipeline setup wizard
+? Please enter the path to the application's Handel config file ./handel.yml
+? Please enter the path to the Handel-CodePipeline config file ./handel-codepipeline.yml
+? Please enter the path to the directory containing the Handel account configuration files /path/to/account/config/files
+? Please enter a valid GitHub access token (CodePipeline will use this to pull your repo) SOMEFAKETOKEN
+? What is the ID of the account you wish to use for your pipeline 'dev' 111111111111
+```
+
+After you provide the appropriate input, Handel-CodePipeline will create the pipeline with the specified phases.

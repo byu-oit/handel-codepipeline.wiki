@@ -1,7 +1,0 @@
-* [[Home]]
-  * [[Using Handel-CodePipeline]]
-  * [[Handel-CodePipeline File]]
-* [[Pipeline Phase Types]]
-  * [[GitHub]]
-  * [[CodeBuild]]
-  * [[Handel]]

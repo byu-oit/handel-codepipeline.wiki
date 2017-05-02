@@ -1,1 +1,1 @@
-The Handel-CodePipeline docs have moved to http://handel-codepipeline.readthedocs.io/en/latest/index.html
+The Handel-CodePipeline docs have moved to http://handel-codepipeline.readthedocs.io

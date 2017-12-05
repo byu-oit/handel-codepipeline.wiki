@@ -10,4 +10,4 @@ The Deploy action consists of the following operations:
 
 The following sequence diagram illustrates the above operations graphically:
 
-[[/images/handel-deploy-lifecycle-sequence.jpg]]
+[[/images/handel-codepipeline-deploy-lifecycle-sequence.jpg]]
